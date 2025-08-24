@@ -5,9 +5,9 @@ shared.Global = {
         ['Mode'] = 'Target',
         ['Auto'] = true,
         ['Prediction'] = {  
-            ['X'] = 0,  
-            ['Y'] = 0,  
-            ['Z'] = 0
+            ['X'] = 0.125,  
+            ['Y'] = 0.125,  
+            ['Z'] = 0.125
         }
     },
 
@@ -41,9 +41,9 @@ shared.Global = {
     },
 
     ['FOV'] = {
-        ['Revolver'] = {6, 6, 6},
-        ['DoubleBarrelSG'] = {6, 6, 6},
-        ['Rifle'] = {6, 6, 6},
+        ['Revolver'] = {15, 15, 15},
+        ['DoubleBarrelSG'] = {15, 15, 15},
+        ['Rifle'] = {15, 15, 15},
         ['TacticalShotgun'] = {18, 15, 13},
         ['AUG'] = {6, 6, 6},
     },
